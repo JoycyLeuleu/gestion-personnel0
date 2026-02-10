@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\gestion-personnel\bin\Debug\net8.0\gestion-personnel.exe
+C:\Users\HP\source\repos\gestion-personnel\bin\Debug\net8.0\gestion-personnel.deps.json
+C:\Users\HP\source\repos\gestion-personnel\bin\Debug\net8.0\gestion-personnel.runtimeconfig.json
+C:\Users\HP\source\repos\gestion-personnel\bin\Debug\net8.0\gestion-personnel.dll
+C:\Users\HP\source\repos\gestion-personnel\bin\Debug\net8.0\gestion-personnel.pdb
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\gestion-personnel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\gestion-personnel.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\gestion-personnel.AssemblyInfo.cs
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\gestion-personnel.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\gestion-personnel.dll
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\refint\gestion-personnel.dll
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\gestion-personnel.pdb
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\gestion-personnel.genruntimeconfig.cache
+C:\Users\HP\source\repos\gestion-personnel\obj\Debug\net8.0\ref\gestion-personnel.dll
